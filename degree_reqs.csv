@@ -1,0 +1,11 @@
+course_id,title,prerequisites
+CSE 3380,Linear Algebra for CSE,"CSE 2315"
+CSE 1325,Object-Oriented Programming,"CSE 1320"
+CSE 2312,Computer Organization & Assembly Language Programming,"CSE 1106,CSE 1320"
+CSE 3318,Algorithms & Data Structures,"CSE 1320,CSE 1325"
+IE 3301,Engineering Probability,"MATH 2425"
+CSE 1310,Introduction to Computers & Programming,"MATH 1302"
+COMS 2302,Professional and Technical Communication for Science and Engineering,"ENGL 1301"
+IE 2308,Economics for Engineers,"MATH 2425"
+CSE 1320,Intermediate Programming,"CSE 1310"
+HIST 1302,History of the United States 1865 - Present,""

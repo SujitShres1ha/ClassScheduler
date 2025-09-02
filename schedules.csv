@@ -1,0 +1,77 @@
+course_id,title,section,days,start_time,end_time,instructor
+CSE 3380,Linear Algebra for CSE,003,Friday,09:00AM,11:50AM,Francklin Rivas
+CSE 3380,Linear Algebra for CSE,004,Thursday,04:00PM,06:50PM,Francklin Rivas
+CSE 3380,Linear Algebra for CSE,001,"Tuesday|Thursday",12:30PM,01:50PM,Alex Jon Dillhoff
+CSE 3380,Linear Algebra for CSE,002,"Tuesday|Thursday",09:30AM,10:50AM,Alex Jon Dillhoff
+CSE 1325,Object-Oriented Programming,001,"Tuesday|Thursday",08:00AM,09:20AM,George Fowler Rice
+CSE 1325,Object-Oriented Programming,005,"Tuesday|Thursday",12:30PM,01:50PM,Marika Apostolova
+CSE 1325,Object-Oriented Programming,006,"Monday|Wednesday|Friday",11:00AM,11:50AM,Marika Apostolova
+CSE 1325,Object-Oriented Programming,002,"Tuesday|Thursday",09:30AM,10:50AM,George Fowler Rice
+CSE 1325,Object-Oriented Programming,003,"Tuesday|Thursday",02:00PM,03:20PM,Jiandong Wang
+CSE 2312,Computer Organization & Assembly Language Programming,001,"Tuesday|Thursday",05:30PM,06:50PM,Muhammad Rashed
+CSE 2312,Computer Organization & Assembly Language Programming,005,"Monday|Wednesday",04:00PM,05:20PM,Chenxi Wang
+CSE 2312,Computer Organization & Assembly Language Programming,006,"Monday|Wednesday",05:30PM,06:50PM,Chenxi Wang
+CSE 2312,Computer Organization & Assembly Language Programming,007,"Monday|Wednesday",07:00PM,08:20PM,Chenxi Wang
+CSE 2312,Computer Organization & Assembly Language Programming,002,"Monday|Wednesday",02:30PM,03:50PM,Xiaojun Shang
+CSE 2312,Computer Organization & Assembly Language Programming,003,"Tuesday|Thursday",03:30PM,04:50PM,Dianqi Han
+CSE 2312,Computer Organization & Assembly Language Programming,004,"Tuesday|Thursday",03:30PM,04:50PM,Muhammad Rashed
+CSE 3318,Algorithms & Data Structures,001,"Tuesday|Thursday",09:30AM,10:50AM,Alexandra Stefan
+CSE 3318,Algorithms & Data Structures,002,"Tuesday|Thursday",11:00AM,12:20PM,Alexandra Stefan
+CSE 3318,Algorithms & Data Structures,003,"Tuesday|Thursday",02:00PM,03:20PM,Bob P Weems
+CSE 3318,Algorithms & Data Structures,004,"Tuesday|Thursday",11:00AM,12:20PM,Bob P Weems
+CSE 3318,Algorithms & Data Structures,006,"Monday|Wednesday|Friday",10:00AM,10:50AM,Darin Brezeale
+CSE 3318,Algorithms & Data Structures,005,"Monday|Wednesday",01:00PM,02:20PM,Allison Sullivan
+IE 3301,Engineering Probability,001,"Monday|Wednesday|Friday",11:00AM,11:50AM,Shuchi Deb
+IE 3301,Engineering Probability,003,"Tuesday|Thursday",09:30AM,10:50AM,Maysaa M Hamdan
+IE 3301,Engineering Probability,004,"Monday|Wednesday",01:00PM,02:20PM,Kwok Tsui
+IE 3301,Engineering Probability,006,"Tuesday|Thursday",11:00AM,12:20PM,Aera K Leboulluec
+IE 3301,Engineering Probability,009,"Tuesday|Thursday",02:00PM,03:20PM,Aera K Leboulluec
+IE 3301,Engineering Probability,010,"Tuesday|Thursday",12:30PM,01:50PM,Maysaa M Hamdan
+IE 3301,Engineering Probability,007,"Tuesday|Thursday",11:00AM,12:20PM,Emma Yang
+IE 3301,Engineering Probability,008,"Tuesday|Thursday",09:30AM,10:50AM,Emma Yang
+CSE 1310,Introduction to Computers & Programming,001,"Tuesday|Thursday",11:00AM,12:20PM,Md Salik Parwez
+CSE 1310,Introduction to Computers & Programming,002,"Tuesday|Thursday",12:30PM,01:50PM,Marnim Galib
+CSE 1310,Introduction to Computers & Programming,003,"Tuesday|Thursday",03:30PM,04:50PM,Donna Marjorie French
+CSE 1310,Introduction to Computers & Programming,004,"Monday|Wednesday",01:00PM,02:20PM,Alexandra Stefan
+CSE 1310,Introduction to Computers & Programming,005,"Tuesday|Thursday",11:00AM,12:20PM,Donna Marjorie French
+CSE 1310,Introduction to Computers & Programming,006,"Monday|Wednesday",02:30PM,03:50PM,Marnim Galib
+CSE 1310,Introduction to Computers & Programming,007,"Monday|Wednesday",04:00PM,05:20PM,Alexandra Stefan
+CSE 1310,Introduction to Computers & Programming,008,"Tuesday|Thursday",12:30PM,01:50PM,Chris Conly
+CSE 1310,Introduction to Computers & Programming,009,"Monday|Wednesday",02:30PM,03:50PM,Donna Marjorie French
+CSE 1310,Introduction to Computers & Programming,010,"Monday|Wednesday|Friday",11:00AM,11:50AM,Marnim Galib
+COMS 2302,Professional and Technical Communication for Science and Engineering,001,"Monday|Wednesday|Friday",08:00AM,08:50AM,Damla A Ricks
+COMS 2302,Professional and Technical Communication for Science and Engineering,002,"Monday|Wednesday|Friday",09:00AM,09:50AM,Jill James
+COMS 2302,Professional and Technical Communication for Science and Engineering,003,"Monday|Wednesday|Friday",09:00AM,09:50AM,Richard C White
+COMS 2302,Professional and Technical Communication for Science and Engineering,004,"Monday|Wednesday|Friday",10:00AM,10:50AM,Richard C White
+COMS 2302,Professional and Technical Communication for Science and Engineering,005,"Monday|Wednesday|Friday",11:00AM,11:50AM,Richard C White
+COMS 2302,Professional and Technical Communication for Science and Engineering,006,"Monday|Wednesday|Friday",01:00PM,01:50PM,Richard C White
+COMS 2302,Professional and Technical Communication for Science and Engineering,007,"Monday|Wednesday|Friday",01:00PM,01:50PM,Damla A Ricks
+COMS 2302,Professional and Technical Communication for Science and Engineering,008,"Monday|Wednesday|Friday",01:00PM,01:50PM,Jill James
+COMS 2302,Professional and Technical Communication for Science and Engineering,009,"Monday",06:00PM,08:50PM,Melinda Long
+COMS 2302,Professional and Technical Communication for Science and Engineering,017,"Tuesday",06:00PM,08:50PM,Melinda Long
+COMS 2302,Professional and Technical Communication for Science and Engineering,018,"Thursday",06:00PM,08:50PM,To be Announced
+COMS 2302,Professional and Technical Communication for Science and Engineering,019,"Monday|Wednesday|Friday",09:00AM,09:50AM,Varaidzo Nyamandi
+COMS 2302,Professional and Technical Communication for Science and Engineering,020,"Monday|Wednesday|Friday",10:00AM,10:50AM,Damla A Ricks
+COMS 2302,Professional and Technical Communication for Science and Engineering,021,"Monday|Wednesday|Friday",11:00AM,11:50AM,Gregory Scott McCown
+COMS 2302,Professional and Technical Communication for Science and Engineering,010,"Tuesday|Thursday",08:00AM,09:20AM,Robert Ortiz
+COMS 2302,Professional and Technical Communication for Science and Engineering,011,"Tuesday|Thursday",09:30AM,10:50AM,Robert Ortiz
+COMS 2302,Professional and Technical Communication for Science and Engineering,012,"Tuesday|Thursday",09:30AM,10:50AM,Abigail Warren Dase
+IE 3301,Engineering Probability,002,"Tuesday|Thursday",12:30PM,01:50PM,Brian L Huff
+IE 3301,Engineering Probability,003,"Monday|Wednesday|Friday",10:00AM,10:50AM,Mahmudur Rahman
+IE 3301,Engineering Probability,004,"Tuesday|Thursday",09:30AM,10:50AM,Dervis Ozay
+IE 3301,Engineering Probability,005,"Monday|Wednesday|Friday",11:00AM,11:50AM,Yuan Zhou
+CSE 1320,Intermediate Programming,001,"Monday|Wednesday",01:00PM,02:20PM,Cesar Torres
+CSE 1320,Intermediate Programming,002,"Monday|Wednesday|Friday",09:00AM,09:50AM,Marika Apostolova
+CSE 1320,Intermediate Programming,004,"Tuesday|Thursday",07:00PM,08:20PM,Jiandong Wang
+CSE 1320,Intermediate Programming,005,"Monday|Wednesday|Friday",10:00AM,10:50AM,Marika Apostolova
+CSE 1320,Intermediate Programming,006,"Monday|Wednesday|Friday",11:00AM,11:50AM,Alex Jon Dillhoff
+CSE 1320,Intermediate Programming,003,"Tuesday|Thursday",02:00PM,03:20PM,Donna Marjorie French
+HIST 1302,History of the United States 1865 - Present,001,"Monday|Wednesday|Friday",09:00AM,09:50AM,Jonathan M Steplyk
+HIST 1302,History of the United States 1865 - Present,002,"Monday|Wednesday|Friday",11:00AM,11:50AM,Ashley M Umphenour
+HIST 1302,History of the United States 1865 - Present,003,"Monday|Wednesday|Friday",10:00AM,10:50AM,Halen J. Watkins
+HIST 1302,History of the United States 1865 - Present,004,"Monday|Wednesday",01:00PM,02:20PM,Karen E Beasley
+HIST 1302,History of the United States 1865 - Present,005,"Tuesday|Thursday",02:00PM,03:20PM,Cristina Salinas
+HIST 1302,History of the United States 1865 - Present,006,"Tuesday|Thursday",11:00AM,12:20PM,David C Lafevor
+HIST 1302,History of the United States 1865 - Present,008,"Monday|Wednesday",05:30PM,06:50PM,Ashley M Umphenour
+
+

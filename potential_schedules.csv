@@ -1,0 +1,133 @@
+schedule_number,course_id,title,section,instructor,days,start_time,end_time
+1,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+1,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+1,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+2,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+2,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+2,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+3,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+3,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+3,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+4,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+4,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+4,COMS 2302,Professional and Technical Communication for Science and Engineering,006,Richard C White,Monday|Wednesday|Friday,1:00PM,1:50PM
+5,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+5,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+5,COMS 2302,Professional and Technical Communication for Science and Engineering,007,Damla A Ricks,Monday|Wednesday|Friday,1:00PM,1:50PM
+6,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+6,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+6,COMS 2302,Professional and Technical Communication for Science and Engineering,008,Jill James,Monday|Wednesday|Friday,1:00PM,1:50PM
+7,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+7,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+7,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+8,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+8,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+8,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+9,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+9,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+9,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+10,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+10,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+10,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+11,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+11,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+11,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+12,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+12,COMS 2302,Professional and Technical Communication for Science and Engineering,005,Richard C White,Monday|Wednesday|Friday,11:00AM,11:50AM
+12,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+13,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+13,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+13,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+14,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+14,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+14,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+15,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+15,COMS 2302,Professional and Technical Communication for Science and Engineering,021,Gregory Scott McCown,Monday|Wednesday|Friday,11:00AM,11:50AM
+15,IE 3301,Engineering Probability,004,Kwok Tsui,Monday|Wednesday,1:00PM,2:20PM
+16,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+16,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+16,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+17,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+17,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+17,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+18,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+18,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+18,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+19,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+19,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+19,COMS 2302,Professional and Technical Communication for Science and Engineering,006,Richard C White,Monday|Wednesday|Friday,1:00PM,1:50PM
+20,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+20,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+20,COMS 2302,Professional and Technical Communication for Science and Engineering,007,Damla A Ricks,Monday|Wednesday|Friday,1:00PM,1:50PM
+21,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+21,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+21,COMS 2302,Professional and Technical Communication for Science and Engineering,008,Jill James,Monday|Wednesday|Friday,1:00PM,1:50PM
+22,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+22,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+22,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+23,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+23,CSE 3318,Algorithms & Data Structures,006,Darin Brezeale,Monday|Wednesday|Friday,10:00AM,10:50AM
+23,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+24,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+24,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+24,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+25,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+25,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+25,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+26,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+26,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+26,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+27,COMS 2302,Professional and Technical Communication for Science and Engineering,004,Richard C White,Monday|Wednesday|Friday,10:00AM,10:50AM
+27,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+27,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+28,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+28,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+28,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+29,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+29,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+29,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+30,COMS 2302,Professional and Technical Communication for Science and Engineering,020,Damla A Ricks,Monday|Wednesday|Friday,10:00AM,10:50AM
+30,IE 3301,Engineering Probability,001,Shuchi Deb,Monday|Wednesday|Friday,11:00AM,11:50AM
+30,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+31,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+31,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+31,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+32,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+32,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+32,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+33,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+33,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+33,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+34,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+34,COMS 2302,Professional and Technical Communication for Science and Engineering,005,Richard C White,Monday|Wednesday|Friday,11:00AM,11:50AM
+34,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+35,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+35,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+35,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+36,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+36,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+36,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+37,IE 3301,Engineering Probability,003,Mahmudur Rahman,Monday|Wednesday|Friday,10:00AM,10:50AM
+37,COMS 2302,Professional and Technical Communication for Science and Engineering,021,Gregory Scott McCown,Monday|Wednesday|Friday,11:00AM,11:50AM
+37,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+38,COMS 2302,Professional and Technical Communication for Science and Engineering,001,Damla A Ricks,Monday|Wednesday|Friday,8:00AM,8:50AM
+38,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+38,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+39,COMS 2302,Professional and Technical Communication for Science and Engineering,002,Jill James,Monday|Wednesday|Friday,9:00AM,9:50AM
+39,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+39,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+40,COMS 2302,Professional and Technical Communication for Science and Engineering,003,Richard C White,Monday|Wednesday|Friday,9:00AM,9:50AM
+40,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+40,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+41,COMS 2302,Professional and Technical Communication for Science and Engineering,004,Richard C White,Monday|Wednesday|Friday,10:00AM,10:50AM
+41,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+41,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+42,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+42,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+42,COMS 2302,Professional and Technical Communication for Science and Engineering,009,Melinda Long,Monday,6:00PM,8:50PM
+43,COMS 2302,Professional and Technical Communication for Science and Engineering,019,Varaidzo Nyamandi,Monday|Wednesday|Friday,9:00AM,9:50AM
+43,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+43,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
+44,COMS 2302,Professional and Technical Communication for Science and Engineering,020,Damla A Ricks,Monday|Wednesday|Friday,10:00AM,10:50AM
+44,IE 3301,Engineering Probability,005,Yuan Zhou,Monday|Wednesday|Friday,11:00AM,11:50AM
+44,CSE 3318,Algorithms & Data Structures,005,Allison Sullivan,Monday|Wednesday,1:00PM,2:20PM
